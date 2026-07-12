@@ -7,6 +7,8 @@ import { useState } from "react"
 import { BrandMark } from "@/components/shared/brand-mark"
 import { Button, buttonVariants } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
+import KeeLa from "@/assets/keelogo_w.png"
+import Image from "next/image"
 
 const navLinks = [
   { href: "#services", label: "Services" },
@@ -23,7 +25,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 w-full border-b border-[#e7e8eb] bg-white/85 backdrop-blur-md">
       <div className="mx-auto w-full max-w-[1580px] px-6">
         <nav className="flex h-[72px] w-full items-center justify-between">
-          <BrandMark />
+          <Image src={KeeLa} width={140} height={50} alt="keela" />
 
           <div className="hidden items-center gap-8 md:flex">
             {navLinks.map((link) => (

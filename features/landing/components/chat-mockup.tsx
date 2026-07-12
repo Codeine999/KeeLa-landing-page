@@ -1,6 +1,8 @@
 import { Globe2, MessageCircle, Send, Sparkles } from "lucide-react"
 
 import { cn } from "@/lib/utils"
+import KeeLa from "@/assets/keela.png"
+import Image from "next/image"
 
 type ChatMockupProps = {
   className?: string
@@ -25,8 +27,8 @@ export function ChatMockup({ className }: ChatMockupProps) {
       <div className="relative z-10 flex h-full w-full flex-col overflow-hidden rounded-[28px] border border-[#e7e8eb] bg-white shadow-[0_30px_80px_-30px_rgba(0,0,0,0.25)]">
         <div className="flex items-center justify-between border-b border-[#e7e8eb] px-5 py-4">
           <div className="flex items-center gap-2.5">
-            <div className="grid size-8 place-items-center rounded-full bg-[#121316] text-white">
-              <Sparkles className="size-3.5 fill-white" />
+            <div className="grid size-8.5 place-items-center rounded-full  text-white">
+              <Image src={KeeLa} alt="keeLa" width={70} height={70} className="rounded-full" />
             </div>
             <div>
               <p className="text-[13px] font-semibold text-[#121316]">

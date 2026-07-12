@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Repliq - AI Customer Support",
+  title: "Keela",
   description:
     "AI chatbot services for automated customer support across LINE, Messenger, and web chat.",
 };
